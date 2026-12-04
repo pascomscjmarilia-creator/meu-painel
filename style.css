@@ -3,7 +3,9 @@
   --cor-fundo: #f2f4f7;
 }
 
-* { box-sizing: border-box; }
+* {
+  box-sizing: border-box;
+}
 
 body {
   margin: 0;
@@ -19,10 +21,45 @@ header {
   text-align: center;
 }
 
-header h1 { margin: 0; font-size: 1.5rem; }
-header p { margin: 6px 0 0; }
+header h1 {
+  margin: 0;
+  font-size: 1.5rem;
+}
 
-main { max-width: 640px; margin: 0 auto; padding: 16px; }
+header p {
+  margin: 6px 0 0;
+}
+
+main {
+  max-width: 640px;
+  margin: 0 auto;
+  padding: 16px;
+}
+
+.resumo {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.resumo div {
+  background: #fff;
+  border-radius: 10px;
+  padding: 12px;
+  text-align: center;
+}
+
+.resumo strong {
+  display: block;
+  color: var(--cor-principal);
+  font-size: 1.35rem;
+}
+
+.resumo span {
+  color: #556;
+  font-size: 0.8rem;
+}
 
 input {
   width: 100%;
@@ -32,7 +69,12 @@ input {
   border-radius: 8px;
 }
 
-nav { display: flex; flex-wrap: wrap; gap: 8px; margin: 12px 0; }
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 12px 0;
+}
 
 button {
   padding: 8px 14px;
@@ -44,7 +86,10 @@ button {
   cursor: pointer;
 }
 
-button.ativo { background: var(--cor-principal); color: #fff; }
+button.ativo {
+  background: var(--cor-principal);
+  color: #fff;
+}
 
 article {
   background: #fff;
@@ -54,6 +99,66 @@ article {
   border-left: 5px solid var(--cor-principal);
 }
 
-article h2 { margin: 0 0 6px; font-size: 1.1rem; }
-article p { margin: 0 0 8px; }
-article small { color: #667; }
+article h2 {
+  margin: 0 0 6px;
+  font-size: 1.1rem;
+}
+
+article p {
+  margin: 0 0 8px;
+}
+
+article small {
+  color: #667;
+}
+
+.prioridade-alta {
+  border-left-color: #b42318;
+}
+
+.prioridade-baixa {
+  border-left-color: #7a8796;
+}
+
+.etiqueta {
+  display: inline-block;
+  margin-bottom: 8px;
+  padding: 3px 8px;
+  border-radius: 12px;
+  background: #e7eef5;
+  color: #244a6a;
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+
+.etiqueta-alta {
+  background: #fbe9e7;
+  color: #9b1c1c;
+}
+
+.etiqueta-baixa {
+  background: #edf0f3;
+  color: #596675;
+}
+
+.acao {
+  display: inline-block;
+  margin-top: 12px;
+  padding: 8px 12px;
+  border-radius: 6px;
+  background: var(--cor-principal);
+  color: #fff;
+  text-decoration: none;
+  font-size: 0.9rem;
+}
+
+.acao:hover,
+.acao:focus {
+  background: #163b5d;
+}
+
+@media (max-width: 460px) {
+  .resumo {
+    grid-template-columns: 1fr;
+  }
+}
