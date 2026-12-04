@@ -2,7 +2,7 @@
 
 Mural de avisos com busca e filtros. É o modelo do passo a passo "Meu primeiro painel no GitHub".
 
-Endereço: https://lpk-lpk.github.io/meu-painel/
+Endereço: Endereço: https://pascomscjmarilia-creator.github.io/meu-painel/
 
 | Arquivo | Para que serve |
 |---|---|
